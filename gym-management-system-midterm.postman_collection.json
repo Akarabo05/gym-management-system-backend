@@ -1,0 +1,791 @@
+{
+  "info": {
+    "_postman_id": "af8252d3-6adf-449d-b325-67b42456a650",
+    "name": "gym",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "get all disciplines",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/disciplines/all",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "disciplines",
+            "all"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": [],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "var list = pm.response.json();\\r list.forEach(function(d){\\r \\    pm.collectionVariables.set(\"disc_\" + d.name, d.id);\\r });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "get all members",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/members/all",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "members",
+            "all"
+          ],
+          "port": "8086"
+        }
+      },
+      "response": [],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "var list = pm.response.json();\\r list.forEach(function(m){\\r \\    pm.collectionVariables.set(\"member_\" + m.firstName, m.id);\\r });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "get all trainers",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/trainers/all",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "trainers",
+            "all"
+          ],
+          "port": "8086"
+        }
+      },
+      "response": [],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "var list = pm.response.json();\\r list.forEach(function(t){\\r \\    pm.collectionVariables.set(\"trainer_\" + t.lastName, t.id);\\r });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "get all zones",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/training-zones/all",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "training-zones",
+            "all"
+          ],
+          "port": "8086"
+        }
+      },
+      "response": [],
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "var list = pm.response.json();\\r list.forEach(function(z){\\r \\    pm.collectionVariables.set(\"zone_\" + z.zoneNumber, z.id);\\r });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save discipline2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/disciplines/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "disciplines",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"name\": \"Weightlifting\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save discipline3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/disciplines/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "disciplines",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"name\": \"Yoga\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save discipline4",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/disciplines/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "disciplines",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"name\": \"Boxing\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save dscipline1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/disciplines/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "disciplines",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"name\": \"Cardio\" }\\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save member1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/members/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "members",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"firstName\": \"Alice\", \"lastName\": \"Kagame\", \"membershipNumber\": \"GYM-0456\", \"phone\": \"0788111111\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save member2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/members/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "members",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"firstName\": \"Eric\", \"lastName\": \"Kagame\", \"membershipNumber\": \"GYM-0457\", \"phone\": \"0788111112\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save member3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/members/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "members",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"firstName\": \"Diane\", \"lastName\": \"Mukamana\", \"membershipNumber\": \"GYM-0458\", \"phone\": \"0788111113\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save member4",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/members/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "members",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"firstName\": \"Patrick\", \"lastName\": \"Habimana\", \"membershipNumber\": \"GYM-0459\", \"phone\": \"0788111114\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save member5",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/members/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "members",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"firstName\": \"Sandrine\", \"lastName\": \"Ishimwe\", \"membershipNumber\": \"GYM-0460\", \"phone\": \"0788111115\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save trainer1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/trainers/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "trainers",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\\r  \\  \"firstName\": \"Jean\",\\r  \\  \"lastName\": \"Mugisha\",\\r  \\  \"phone\": \"0788000001\",\\r  \\  \"trainingZone\": { \"id\": \"{{zone_1}}\" },\\r  \\  \"disciplines\": [ { \"id\": \"{{disc_Cardio}}\" }, { \"id\": \"{{disc_Yoga}}\" } ]\\r  }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save zone1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/training-zones/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "training-zones",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"zoneNumber\": 1, \"name\": \"Cardio Floor\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save zone2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/training-zones/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "training-zones",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"zoneNumber\": 2, \"name\": \"Weights Area\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save zone3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/training-zones/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "training-zones",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"zoneNumber\": 3, \"name\": \"Studio\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "save zone4",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8086/api/training-zones/save",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "api",
+            "training-zones",
+            "save"
+          ],
+          "port": "8086"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{ \"zoneNumber\": 4, \"name\": \"Boxing Ring\" }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "zone_1",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "zone_2",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "zone_3",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "zone_4",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "disc_Cardio",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "disc_Weightlifting",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "disc_Yoga",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "disc_Boxing",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "trainer_Mugisha",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "trainer_Ingabire",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "trainer_Nkurunziza",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "member_Alice",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "member_Eric",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "member_Diane",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "member_Patrick",
+      "value": "",
+      "type": "string"
+    },
+    {
+      "key": "member_Sandrine",
+      "value": "",
+      "type": "string"
+    }
+  ]
+}
