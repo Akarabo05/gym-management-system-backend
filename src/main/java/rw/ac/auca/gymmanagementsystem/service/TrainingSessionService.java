@@ -54,17 +54,29 @@ public class TrainingSessionService {
 
     public String saveTrainingSession(TrainingSession session){
 
+        if(session.getSessionDate() == null){
+            return "Training session date is required";
+        }
+        if(session.getSessionDate().isBefore(LocalDate.now())){
+            return "Training session date cannot be in the past";
+        }
+
         String problem = checkMemberAndTrainer(session);
         if(problem != null){
             return problem;
         }
 
+        if(sessionRepo.existsByTrainerIdAndSessionDateAndStatusNot(
+                session.getTrainer().getId(), session.getSessionDate(), SessionStatus.MISSED)){
+            return "Trainer already has a session on that date";
+        }
+
         session.setMember(memRepo.findById(session.getMember().getId()).get());
         session.setTrainer(trainRepo.findById(session.getTrainer().getId()).get());
+        session.setStatus(SessionStatus.BOOKED);
         sessionRepo.save(session);
         return "Training session saved successfully";
     }
-
     public List<TrainingSession> getAllTrainingSessions(){
         return sessionRepo.findAll();
     }
